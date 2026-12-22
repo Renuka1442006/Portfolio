@@ -16,10 +16,10 @@ export const PORTFOLIO_DATA = {
     ],
     bio: "I love turning ideas into meaningful digital experiences. I enjoy solving problems, learning new technologies, building projects, and continuously improving myself as a developer.",
     shortPhilosophy: "I believe learning never stops. Every project, problem, and new technology is another opportunity to become better.",
-    email: "YOUR_EMAIL@gmail.com",
-    github: "https://github.com/YOUR_GITHUB_URL",
-    linkedin: "https://linkedin.com/in/YOUR_LINKEDIN_URL",
-    resume: "#YOUR_RESUME_URL",
+    email: "renuka1442006@gmail.com",
+    github: "https://github.com/Renuka1442006",
+    linkedin: "https://www.linkedin.com/in/renuka-khune/",
+    resume: "https://drive.google.com/file/d/1vzgHV87_dWt_iZPsXbh1F1d4CZ4DVSeG/view?usp=drivesdk",
     location: "India",
     status: "Available for Software Engineering Internships & Roles 🚀"
   },
@@ -96,7 +96,7 @@ export const PORTFOLIO_DATA = {
       institution: "Self-Driven Practice & Coursework",
       description: "Deep-diving into Object-Oriented Programming principles, Java Collections, recursion, dynamic programming, and LeetCode problem solving.",
       skills: ["Java 17+", "Collections", "Trees & Graphs", "Time/Space Optimization"],
-      achievements: "Solved 150+ DSA problems across arrays, linked lists, stacks, queues, and graph algorithms.",
+      achievements: "Solved 500+ DSA problems across arrays, linked lists, stacks, queues, and graph algorithms.",
       icon: "code"
     },
     {
@@ -105,7 +105,7 @@ export const PORTFOLIO_DATA = {
       institution: "Hands-on Development",
       description: "Crafting end-to-end applications using React, Node.js, Express, MongoDB, and modern Tailwind design systems.",
       skills: ["React.js", "Node.js", "Express.js", "MongoDB", "REST APIs", "Tailwind CSS"],
-      achievements: "Architected and delivered PublicPlus and FoodWasteOptimizer platforms.",
+      achievements: "Architected and delivered SmartMail and PublicPlus platforms.",
       icon: "rocket"
     },
     {
@@ -128,41 +128,24 @@ export const PORTFOLIO_DATA = {
     }
   ],
 
-  skills: {
-    programming: [
-      { name: "Java", level: "Advanced", desc: "Core language for Object-Oriented Programming and DSA practice.", color: "#f89820", icon: "Coffee" },
-      { name: "C++", level: "Intermediate", desc: "Used for high-performance memory concepts and competitive programming.", color: "#00599C", icon: "Code2" },
-      { name: "JavaScript", level: "Advanced", desc: "Primary language for modern interactive web apps and full-stack development.", color: "#F7DF1E", icon: "FileJson" },
-      { name: "Python", level: "Intermediate", desc: "Scripting, rapid prototyping, and AI/ML experiments.", color: "#3776AB", icon: "Terminal" }
-    ],
-    web: [
-      { name: "React.js", level: "Advanced", desc: "Component architecture, custom hooks, state management, and modern UI.", color: "#61DAFB", icon: "Atom" },
-      { name: "Node.js", level: "Intermediate", desc: "Asynchronous backend server creation and RESTful API architecture.", color: "#339933", icon: "Server" },
-      { name: "Express.js", level: "Intermediate", desc: "Flexible web framework for routing, middleware, and backend API endpoints.", color: "#000000", icon: "Cpu" },
-      { name: "Tailwind CSS", level: "Advanced", desc: "Utility-first styling for glassmorphism, responsive visual design, and themes.", color: "#06B6D4", icon: "Palette" },
-      { name: "HTML5 & CSS3", level: "Advanced", desc: "Semantic web structure, flexbox, CSS grid, animations, and accessibility.", color: "#E34F26", icon: "Layout" }
-    ],
-    database: [
-      { name: "MongoDB", level: "Intermediate", desc: "NoSQL document storage, schemas, aggregation pipelines, and Atlas cloud.", color: "#47A248", icon: "Database" },
-      { name: "MySQL", level: "Intermediate", desc: "Relational database design, multi-table joins, normalization, and indexing.", color: "#4479A1", icon: "HardDrive" },
-      { name: "SQL", level: "Intermediate", desc: "Structured Query Language for complex data retrieval and schema management.", color: "#00758F", icon: "Table" }
-    ],
-    cs: [
-      { name: "Data Structures & Algorithms", level: "Advanced", desc: "Arrays, Linked Lists, Trees, Graphs, Sorting, Searching, and Dynamic Programming.", color: "#EC4899", icon: "Binary" },
-      { name: "OOP", level: "Advanced", desc: "Encapsulation, Polymorphism, Inheritance, Abstraction, and SOLID principles.", color: "#8B5CF6", icon: "Box" },
-      { name: "DBMS", level: "Intermediate", desc: "ACID properties, transactions, ER diagrams, and relational algebra.", color: "#3B82F6", icon: "Layers" },
-      { name: "Operating Systems", level: "Intermediate", desc: "Process management, multithreading, memory allocation, and file systems.", color: "#10B981", icon: "Monitor" },
-      { name: "Computer Networks", level: "Intermediate", desc: "TCP/IP model, HTTP/HTTPS protocols, OSI layers, DNS, and sockets.", color: "#6366F1", icon: "Globe" }
-    ],
-    tools: [
-      { name: "Git", level: "Advanced", desc: "Version control, branching strategies, rebase, and commit management.", color: "#F05032", icon: "GitBranch" },
-      { name: "GitHub", level: "Advanced", desc: "Pull requests, code reviews, GitHub Actions CI/CD basics, and portfolio projects.", color: "#181717", icon: "Github" },
-      { name: "VS Code", level: "Advanced", desc: "Primary IDE configured with custom extensions, debugger, and workspace tools.", color: "#007ACC", icon: "Code" },
-      { name: "Vite", level: "Advanced", desc: "Ultra-fast modern frontend build tool and module bundler.", color: "#646CFF", icon: "Zap" },
-      { name: "Firebase", level: "Intermediate", desc: "Authentication, real-time databases, and cloud hosting.", color: "#FFCA28", icon: "Flame" },
-      { name: "MongoDB Atlas", level: "Intermediate", desc: "Cloud database cluster deployment and security management.", color: "#13AA52", icon: "Cloud" }
-    ]
-  },
+  skills: [
+    {
+      category: "Languages",
+      items: ["Java", "C++", "JavaScript", "Python"]
+    },
+    {
+      category: "Web Development",
+      items: ["React.js", "Node.js & Express", "HTML, CSS & Tailwind CSS", "Chrome Extensions (MV3)"]
+    },
+    {
+      category: "Databases & Cloud",
+      items: ["MongoDB & Atlas", "MySQL & SQL", "Firebase"]
+    },
+    {
+      category: "Tools & CS Core",
+      items: ["Git & GitHub", "Vite", "DSA & OOP", "DBMS, OS & Networks"]
+    }
+  ],
 
   currentlyExploring: [
     { title: "Advanced Java", desc: "Multithreading, Streams API, and Enterprise Framework basics.", icon: "☕" },
@@ -174,6 +157,26 @@ export const PORTFOLIO_DATA = {
   ],
 
   projects: [
+    {
+      id: "smartmail",
+      title: "SmartMail",
+      category: "Chrome Extension + Full-Stack + AI",
+      badge: "Featured Project",
+      shortDesc: "An AI-powered Gmail & Google Meet automation Chrome extension that schedules delayed emails, generates Meet invites, detects smart templates, parses natural-language commands, and scores email risk.",
+      fullDesc: "SmartMail (Email & Meeting AI Agent) is a Manifest V3 Chrome extension paired with a Node.js/Express and MongoDB backend. It injects custom controls directly into Gmail's compose window via MutationObserver, bridges Google OAuth2 tokens into Chrome storage with JWT-secured APIs, reliably dispatches scheduled emails using node-cron even when the browser is closed, automates Google Calendar and Meet conference creation, parses natural-language commands using Gemini AI with a rule-based fallback, and runs heuristic phishing/risk checks.",
+      techStack: ["React.js", "Chrome Extension (MV3)", "Node.js", "Express.js", "MongoDB", "Google APIs", "OAuth2", "node-cron", "Gemini AI"],
+      features: [
+        "Injects Add Meet, AI Schedule, and smart template banners into Gmail compose dialogs via MutationObserver",
+        "Server-side delayed email scheduling with node-cron & MongoDB independent of browser state",
+        "Google OAuth2 login bridged to Chrome extension storage with JWT-protected REST APIs",
+        "Automated Google Calendar event creation & Google Meet link insertion into email drafts",
+        "Natural-language command parsing via Gemini AI (1.5 Flash) with deterministic regex fallback",
+        "Heuristic email risk analyzer flagging urgency keywords, financial phrases, and insecure/shortened URLs"
+      ],
+      liveDemo: "ADD_PROJECT_LINK",
+      github: "YOUR_GITHUB_URL",
+      image: "smartmail_mockup"
+    },
     {
       id: "public-plus",
       title: "PublicPlus",
@@ -192,44 +195,6 @@ export const PORTFOLIO_DATA = {
       liveDemo: "ADD_PROJECT_LINK",
       github: "YOUR_GITHUB_URL",
       image: "publicplus_mockup"
-    },
-    {
-      id: "food-waste-optimizer",
-      title: "FoodWasteOptimizer",
-      category: "Web / Data / Optimization",
-      badge: "Sustainability Tech",
-      shortDesc: "An intelligent food waste optimization platform connecting excess food supply with community kitchens and charities.",
-      fullDesc: "FoodWasteOptimizer addresses urban food wastage by predicting surplus food windows from events and restaurants, matching them efficiently with nearby food shelters to reduce wastage and hunger.",
-      techStack: ["React.js", "Node.js", "Express.js", "MongoDB", "Data Analytics", "Tailwind CSS"],
-      features: [
-        "Surplus Food Listing & Quantity Estimator",
-        "Real-Time Expiry & Pickup Scheduler",
-        "Proximity Matching for Community Shelters",
-        "Impact Dashboard (Meals Saved & Carbon Footprint Reduced)",
-        "Notifications & Order Lifecycle Tracking"
-      ],
-      liveDemo: "ADD_PROJECT_LINK",
-      github: "YOUR_GITHUB_URL",
-      image: "foodwaste_mockup"
-    },
-    {
-      id: "smart-portfolio-ai",
-      title: "3D Interactive Developer Universe",
-      category: "Creative Frontend + 3D",
-      badge: "Personal Brand",
-      shortDesc: "Next-generation 3D developer portfolio built with Three.js, React Three Fiber, Framer Motion, and pastel aesthetic.",
-      fullDesc: "Designed to showcase technical skills, 3D interaction, personal journey, and problem-solving mindset through an immersive digital experience.",
-      techStack: ["React.js", "Three.js", "R3F", "Drei", "Framer Motion", "Tailwind CSS"],
-      features: [
-        "3D Floating Developer Desk Scene",
-        "Interactive Draggable Skill Orbit",
-        "Interactive Developer Terminal & AI Assistant",
-        "Custom Canvas Mini Doodle Space & Pastels UI",
-        "Responsive Glassmorphic Layout"
-      ],
-      liveDemo: "ADD_PROJECT_LINK",
-      github: "YOUR_GITHUB_URL",
-      image: "portfolio_mockup"
     }
   ],
 
@@ -300,7 +265,7 @@ export const PORTFOLIO_DATA = {
   ],
 
   codingStats: {
-    dsaSolved: "150+",
+    dsaSolved: "500+",
     sqlSolved: "50+",
     projectsBuilt: "8+",
     technologiesLearned: "15+",
@@ -308,7 +273,7 @@ export const PORTFOLIO_DATA = {
       { cmd: "help", output: "Available commands: skills, projects, about, contact, resume, clear, philosophy, status" },
       { cmd: "about", output: "Renuka: BTech IT student, Java developer, full-stack enthusiast, problem solver." },
       { cmd: "skills", output: "Java, C++, JavaScript, React, Node.js, Express, MongoDB, MySQL, Data Structures, Tailwind CSS." },
-      { cmd: "projects", output: "1. PublicPlus (Full-Stack+AI) | 2. FoodWasteOptimizer | 3. 3D Developer Portfolio Universe" },
+      { cmd: "projects", output: "1. SmartMail (Chrome Ext + AI) | 2. PublicPlus (Full-Stack+AI)" },
       { cmd: "status", output: "Ready to contribute! Actively seeking Software Engineering Internships & Entry-Level Roles." },
       { cmd: "contact", output: "Email: YOUR_EMAIL@gmail.com | LinkedIn: YOUR_LINKEDIN_URL | GitHub: YOUR_GITHUB_URL" },
       { cmd: "resume", output: "Fetching resume link... Click 'Download Resume' button at top to download PDF!" }
@@ -359,7 +324,7 @@ export const PORTFOLIO_DATA = {
       },
       {
         q: "What projects has Renuka built?",
-        a: "Renuka has built PublicPlus (a civic issue reporting app with AI vision), FoodWasteOptimizer (a food surplus distribution system), and this interactive 3D Developer Portfolio!"
+        a: "Renuka has built SmartMail (an AI-powered Gmail & Meet automation Chrome extension) and PublicPlus (a civic issue reporting app with AI vision)!"
       },
       {
         q: "What is Renuka currently learning?",

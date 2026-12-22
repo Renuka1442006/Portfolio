@@ -1,27 +1,50 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { PORTFOLIO_DATA } from '../../data/portfolioData';
+import profilePhoto from '../../assets/profile.jpeg';
 
 export default function AboutSection() {
-  const { whoAmI } = PORTFOLIO_DATA;
+  const { whoAmI, personal } = PORTFOLIO_DATA;
 
   return (
     <section id="about" className="py-20 px-4 sm:px-8 max-w-7xl mx-auto relative">
       {/* Background Soft Glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[300px] bg-purple-300/20 dark:bg-purple-900/20 rounded-full blur-3xl pointer-events-none" />
 
-      {/* Header */}
-      <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-        <span className="px-4 py-1.5 rounded-full text-xs font-bold tracking-wide uppercase bg-pink-100 dark:bg-pink-900/40 text-pink-700 dark:text-pink-300">
-          WHO AM I?
-        </span>
-        <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white">
-          More Than Just a <span className="text-gradient">Developer</span>
-        </h2>
-        <p className="text-slate-600 dark:text-purple-200 text-sm sm:text-base">
-          I combine analytical problem solving with visual creativity, adaptability, and continuous curiosity.
-        </p>
-      </div>
+      {/* Header with Profile Photograph */}
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.5 }}
+        className="glass-panel max-w-4xl mx-auto mb-16 p-6 sm:p-10 rounded-3xl border border-purple-200/60 dark:border-purple-800/40 flex flex-col md:flex-row items-center gap-8 md:gap-10 relative z-10"
+      >
+        <div className="shrink-0">
+          <div className="w-44 h-56 sm:w-52 sm:h-64 rounded-3xl p-1 bg-gradient-to-tr from-pink-400 via-purple-500 to-sky-400 shadow-lg">
+            <img
+              src={profilePhoto}
+              alt={`${personal.name} — ${personal.heroTitle}`}
+              className="w-full h-full object-cover object-[50%_20%] rounded-[20px] bg-white dark:bg-slate-900"
+              decoding="async"
+            />
+          </div>
+        </div>
+
+        <div className="text-center md:text-left space-y-4">
+          <span className="inline-block px-4 py-1.5 rounded-full text-xs font-bold tracking-wide uppercase bg-pink-100 dark:bg-pink-900/40 text-pink-700 dark:text-pink-300">
+            WHO AM I?
+          </span>
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white">
+            More Than Just a <span className="text-gradient">Developer</span>
+          </h2>
+          <p className="text-slate-600 dark:text-purple-200 text-sm sm:text-base leading-relaxed">
+            I combine analytical problem solving with visual creativity, adaptability, and continuous curiosity.
+          </p>
+          <p className="text-xs sm:text-sm text-slate-500 dark:text-purple-300/90 leading-relaxed">
+            {personal.bio}
+          </p>
+        </div>
+      </motion.div>
 
       {/* 3D Interactive Floating Cards Grid */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">

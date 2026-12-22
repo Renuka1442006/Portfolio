@@ -12,7 +12,6 @@ import PhilosophySection from './components/sections/PhilosophySection';
 import ExploringSection from './components/sections/ExploringSection';
 import CodingSection from './components/sections/CodingSection';
 import CreativeSection from './components/sections/CreativeSection';
-import TestimonialsSection from './components/sections/TestimonialsSection';
 import ContactSection from './components/sections/ContactSection';
 import Footer from './components/layout/Footer';
 import AskPortfolioModal from './components/widgets/AskPortfolioModal';
@@ -72,7 +71,6 @@ export default function App() {
         <ExploringSection />
         <CodingSection />
         <CreativeSection />
-        <TestimonialsSection />
         <ContactSection />
       </main>
 
